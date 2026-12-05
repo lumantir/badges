@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  Live numbers of the world for your README: ships waiting at Hormuz, world risk, ships and aircraft moving right now,<br>
-  bitcoin, countries in armed conflict and internet outages. No key, no sign-up: paste one line and the number refreshes by itself.
+  Live numbers of the world for your README: world risk, ships and aircraft moving right now, countries in armed conflict,<br>
+  bitcoin, internet outages and the ships waiting at the world's busiest straits and ports. No key, no sign-up: paste one line and the number refreshes by itself.
 </p>
 
 <p align="center">
   <a href="https://lumantir.com"><img src="https://lumantir.com/badge/world-risk.svg" alt="World risk"></a>
-  <a href="https://lumantir.com"><img src="https://lumantir.com/badge/hormuz.svg" alt="Ships waiting at Hormuz"></a>
+  <a href="https://lumantir.com"><img src="https://lumantir.com/badge/ships-live.svg" alt="Ships live"></a>
   <a href="https://lumantir.com"><img src="https://lumantir.com/badge/conflicts.svg" alt="Countries in conflict"></a>
 </p>
 
@@ -21,7 +21,6 @@
 
 | Badge | What it shows | Markdown |
 |---|---|---|
-| [![Hormuz](https://lumantir.com/badge/hormuz.svg)](https://lumantir.com) | Ships stopped or waiting in the Strait of Hormuz | `[![Hormuz](https://lumantir.com/badge/hormuz.svg)](https://lumantir.com)` |
 | [![World risk](https://lumantir.com/badge/world-risk.svg)](https://lumantir.com) | World risk from 0 to 10, with the alert level | `[![World risk](https://lumantir.com/badge/world-risk.svg)](https://lumantir.com)` |
 | [![Ships live](https://lumantir.com/badge/ships-live.svg)](https://lumantir.com) | Ships reporting their position in the last hour | `[![Ships live](https://lumantir.com/badge/ships-live.svg)](https://lumantir.com)` |
 | [![Aircraft live](https://lumantir.com/badge/aircraft-live.svg)](https://lumantir.com) | Aircraft in the air right now | `[![Aircraft live](https://lumantir.com/badge/aircraft-live.svg)](https://lumantir.com)` |
@@ -33,7 +32,6 @@
 
 ```markdown
 [![World risk](https://lumantir.com/badge/world-risk.svg)](https://lumantir.com)
-[![Hormuz](https://lumantir.com/badge/hormuz.svg)](https://lumantir.com)
 [![Ships live](https://lumantir.com/badge/ships-live.svg)](https://lumantir.com)
 [![Aircraft live](https://lumantir.com/badge/aircraft-live.svg)](https://lumantir.com)
 [![Bitcoin](https://lumantir.com/badge/bitcoin.svg)](https://lumantir.com)
@@ -47,16 +45,15 @@ Any strait or port Lumantir watches has its own badge: `https://lumantir.com/bad
 
 | Badge | Markdown |
 |---|---|
-| [![Strait of Hormuz](https://lumantir.com/badge/strait/hormuz.svg)](https://lumantir.com) | `[![Strait of Hormuz](https://lumantir.com/badge/strait/hormuz.svg)](https://lumantir.com)` |
-| [![Bab el-Mandeb](https://lumantir.com/badge/strait/bab-el-mandeb.svg)](https://lumantir.com) | `[![Bab el-Mandeb](https://lumantir.com/badge/strait/bab-el-mandeb.svg)](https://lumantir.com)` |
-| [![Suez Canal](https://lumantir.com/badge/strait/suez.svg)](https://lumantir.com) | `[![Suez Canal](https://lumantir.com/badge/strait/suez.svg)](https://lumantir.com)` |
 | [![Panama Canal](https://lumantir.com/badge/strait/panama.svg)](https://lumantir.com) | `[![Panama Canal](https://lumantir.com/badge/strait/panama.svg)](https://lumantir.com)` |
 | [![Malacca](https://lumantir.com/badge/strait/malacca.svg)](https://lumantir.com) | `[![Malacca](https://lumantir.com/badge/strait/malacca.svg)](https://lumantir.com)` |
 | [![Bosphorus](https://lumantir.com/badge/strait/bosphorus.svg)](https://lumantir.com) | `[![Bosphorus](https://lumantir.com/badge/strait/bosphorus.svg)](https://lumantir.com)` |
 | [![Rotterdam](https://lumantir.com/badge/strait/rotterdam.svg)](https://lumantir.com) | `[![Rotterdam](https://lumantir.com/badge/strait/rotterdam.svg)](https://lumantir.com)` |
-| [![Shanghai](https://lumantir.com/badge/strait/shanghai.svg)](https://lumantir.com) | `[![Shanghai](https://lumantir.com/badge/strait/shanghai.svg)](https://lumantir.com)` |
+| [![Antwerp](https://lumantir.com/badge/strait/antwerp.svg)](https://lumantir.com) | `[![Antwerp](https://lumantir.com/badge/strait/antwerp.svg)](https://lumantir.com)` |
+| [![Piraeus](https://lumantir.com/badge/strait/piraeus.svg)](https://lumantir.com) | `[![Piraeus](https://lumantir.com/badge/strait/piraeus.svg)](https://lumantir.com)` |
 | [![Singapore](https://lumantir.com/badge/strait/singapore.svg)](https://lumantir.com) | `[![Singapore](https://lumantir.com/badge/strait/singapore.svg)](https://lumantir.com)` |
 | [![Los Angeles](https://lumantir.com/badge/strait/los-angeles.svg)](https://lumantir.com) | `[![Los Angeles](https://lumantir.com/badge/strait/los-angeles.svg)](https://lumantir.com)` |
+| [![Vancouver](https://lumantir.com/badge/strait/vancouver.svg)](https://lumantir.com) | `[![Vancouver](https://lumantir.com/badge/strait/vancouver.svg)](https://lumantir.com)` |
 
 <details>
 <summary>All ids</summary>
@@ -70,6 +67,10 @@ Ports: `santos`, `paranagua`, `rio-grande`, `itaqui`, `rio-de-janeiro`, `vitoria
 `savannah`, `houston`, `new-orleans`, `los-angeles`, `vancouver`, `panama-atlantico`, `panama-pacifico`, `cartagena`,
 `veracruz`, `buenos-aires`, `callao`, `lagos`, `durban`, `mumbai`, `colombo`, `port-hedland`, `newcastle-au`.
 
+Some areas have thinner live coverage. When an area has no fresh number, its badge shows the last one seen
+with its age (for example `120 ships · 38 waiting · 2d ago`), and `updating…` only when there is nothing recent to show.
+There is also a short alias for the Strait of Hormuz: `https://lumantir.com/badge/hormuz.svg`.
+
 The full list, with names, is in the "areas" field of [`https://lumantir.com/badge/summary.json`](https://lumantir.com/badge/summary.json).
 </details>
 
@@ -78,13 +79,14 @@ The full list, with names, is in the "areas" field of [`https://lumantir.com/bad
 | | |
 |---|---|
 | `?style=flat-square` | square corners: `https://lumantir.com/badge/world-risk.svg?style=flat-square` |
-| HTML | `<a href="https://lumantir.com"><img src="https://lumantir.com/badge/hormuz.svg" alt="Hormuz"></a>` |
+| HTML | `<a href="https://lumantir.com"><img src="https://lumantir.com/badge/world-risk.svg" alt="World risk"></a>` |
 | JSON | the same numbers in one small file: `https://lumantir.com/badge/summary.json` |
 
 ## How it behaves
 
 - **Live.** Each badge is recalculated every 5 minutes. GitHub keeps its copy for the same 5 minutes.
 - **Never a broken zero.** When a number is still being refreshed, the badge says `updating…` instead of showing 0.
+- **Last known value.** A strait or port without a fresh number shows the last one seen, with its age, for up to 30 days.
 - **No key.** Badges are open to everyone. Each network has a generous request limit.
 - **Clickable.** Wrap the image in a link to `https://lumantir.com`, as in every example above, so readers can open the live map.
 
