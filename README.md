@@ -1,6 +1,9 @@
 <p align="center">
-  <a href="https://lumantir.com"><img src="assets/banner.svg" width="100%" alt="LUMANTIR · Live badges"></a>
+  <a href="https://lumantir.com"><img src="https://raw.githubusercontent.com/lumantir/.github/main/assets/olho.gif" width="88" alt="Lumantir"></a>
 </p>
+
+<h1 align="center">L U M A N T I R</h1>
+<p align="center"><b>Live badges</b><br><sub>Live numbers of the world for your README</sub></p>
 
 <p align="center">
   Live numbers of the world for your README: world risk, ships and aircraft moving right now, countries in armed conflict,<br>
